@@ -12,7 +12,7 @@ Perform data analysis on a CSV file to generate insights like total sales, top-p
 ## 📂 Files
 - `sales_data.csv` → dataset
 - `sales_analysis.ipynb` → analysis notebook
-- `sales_summary.csv` → output summary
+- `sales_summary.xls` → output summary
 - `requirements.txt`
 
 ## 🧠 Key Operations
@@ -34,3 +34,4 @@ Perform data analysis on a CSV file to generate insights like total sales, top-p
 ```bash
 pip install -r requirements.txt
 jupyter notebook sales_analysis.ipynb
+
